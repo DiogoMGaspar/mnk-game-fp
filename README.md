@@ -1,6 +1,6 @@
 # MNK Game
 
-A simple implementation of an MNK game (generalised Tic-Tac-Toe). Players take turns to create a sequence of K pieces in any direction.
+A simple implementation of an MNK game (generalised Tic-Tac-Toe). Players take turns to create a sequence of K pieces in any direction. The only available implementation is in portuguese.
 
 This was the first project made for the FP (Fundamentos da Programação / Programming Fundamentals) class at IST.
 
