@@ -8,9 +8,9 @@ This was the first project made for the FP (Fundamentos da Programação / Progr
 
 The board size is customizable to values within 2 ≤ M, N, ≤ 100. The maximum value of K is max(M, N).
 
-## Difficulties
+## Difficulty settings
 
-There are three different difficulties set up:
+There are three different difficulty settings set up:
 
 ### Easy
 
