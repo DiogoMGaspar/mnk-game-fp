@@ -40,7 +40,7 @@ python3 src/mnk_game.py
 
 To run the tests:
 
-Make sure you have pytest. You can install it system-wide set up a virtual environment. For example:
+Make sure you have pytest. You can install it system-wide or set up a virtual environment. For example:
 
 ```bash
 python3 -m venv .venv
