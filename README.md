@@ -26,7 +26,9 @@ Simulates the whole game assuming both players follow the Normal strategy, playi
 
 ## How to play
 
-Edit the main function to fit your intended game settings. Each position is numbered from 1 to M * N, in your turn, simply enter the number of the respective position to play. The first player to reach a sequence of K pieces wins.
+Each position is numbered from 1 to M * N, in your turn, simply enter the number of the respective position to play. The first player to reach a sequence of K pieces wins.
+
+You may edit the main function to fit your intended game settings. 
 
 ## Run
 
