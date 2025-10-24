@@ -913,19 +913,19 @@ def jogo_mnk(cfg, jog, lvl):
 
 
 if __name__ == "__main__":
-    height = 7      # m
-    width  = 3      # n
-    target = 3      # k
+    height = 6      # m
+    width  = 8      # n
+    target = 4      # k
     config = (height, width, target)
 
     player1 = 1
     player2 = -1
-    player = player2
+    player = player1
 
     easy = "facil"
     normal = "normal"
     hard = "dificil"
-    difficulty = easy
+    difficulty = hard
 
     jogo_mnk(config, player, difficulty)
 

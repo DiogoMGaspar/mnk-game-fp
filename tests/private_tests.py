@@ -1,6 +1,6 @@
 import pytest 
 import sys
-import mnk_game as fp
+from src import mnk_game as fp
 
 
 class TestEhTabuleiro:

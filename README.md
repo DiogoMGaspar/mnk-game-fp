@@ -33,7 +33,7 @@ Edit the main function to fit your intended game settings. Each position is numb
 To run the program:
 
 ```bash
-python3 mnk_game.py
+python3 src/mnk_game.py
 ```
 
 To run the tests:
@@ -44,6 +44,6 @@ Make sure you have pytest. You can install it system-wide set up a virtual envir
 python3 -m venv .venv
 source .venv/bin/activate
 pip install pytest
-python3 -m pytest public_tests.py
-python3 -m pytest private_tests.py
+python3 -m pytest tests/public_tests.py
+python3 -m pytest tests/private_tests.py
 ```
